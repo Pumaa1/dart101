@@ -92,6 +92,7 @@ class BankAccount {
     }
   }
 }
+
 //ข้อ 13 (class)
 class BankAccount13 {
   double _balance = 0;
@@ -105,7 +106,6 @@ class BankAccount13 {
 
 //ข้อ 14 (ไม่มี)
 
-
 //ข้อ 15
 class DatabaseConnection {
   static int connectionCount = 0;
@@ -116,9 +116,6 @@ class DatabaseConnection {
 }
 
 //ข้อ 16 (ไม่มี)
-
-
-
 
 void main() {
   //ข้อ 1
@@ -160,18 +157,16 @@ void main() {
   //ข้อ 11
   Circle circle = Circle(5);
   print(circle.area); // 78.53981633974483 (π*5*5)
- 
+
   //ข้อ 12 (ว่าง)
 
-
   //ข้อ 13 (ว่าง)
-
 
   //ข้อ 14
   BankAccount13 myAccount = BankAccount13();
 
-  myAccount.deposit = 100;  // เพิ่ม 100
-  myAccount.deposit = -50;  // ไม่ถูกเพิ่ม เพราะ < 0
+  myAccount.deposit = 100; // เพิ่ม 100
+  myAccount.deposit = -50; // ไม่ถูกเพิ่ม เพราะ < 0
 
   print(myAccount.balance); // 100
 

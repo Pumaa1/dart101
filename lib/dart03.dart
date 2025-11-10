@@ -132,14 +132,6 @@ class Circle extends Shape {
   double getArea() => pi * radius * radius;
 }
 
-
-
-
-
-
-
-
-
 void main() {
   //ข้อ 1 (ว่าง)
 
@@ -210,4 +202,3 @@ void main() {
   print("Color: ${circle.color}, Area: ${circle.getArea()}");
   // Color: Red, Area: 78.53981633974483
 }
-
